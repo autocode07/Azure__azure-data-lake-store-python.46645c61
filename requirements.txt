@@ -1,0 +1,6 @@
+pathlib2
+cffi
+adal
+azure
+pytest
+vcrpy
